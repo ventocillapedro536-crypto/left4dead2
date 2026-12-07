@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+$baseTexture "models\infected\mirage_shadow/witch_eye"
+
+"$nodecal" "1"
+
+"$selfillum" "1"
+}

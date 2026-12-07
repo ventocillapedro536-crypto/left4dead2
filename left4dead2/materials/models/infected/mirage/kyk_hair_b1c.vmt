@@ -1,0 +1,29 @@
+VertexLitGeneric
+{
+$baseTexture "models\infected\mirage\kyk_hair_b"
+
+$bumpmap "models\infected\mirage\kyk_hair_n"
+	$alphatest	1
+	$AlphaTestReference "0.9"
+	$allowalphatocoverage 1
+	$nodecal 1
+	"$ambientocclusion" "0"
+               
+ $halflambert 0
+
+$allowdiffusemodulation 0
+$diffuseexp 1
+
+$lightwarptexture "models\survivors\gambler\gambler_head_wrp"
+
+$phong 1
+$phongfresnelrange_0 ".01"
+$phongfresnelrange_1 ".15"
+$phongfresnelrange_2 1
+$phongfresnelranges "[.07 .3 10]"
+$phongtint "[0.8 0.8 1]"
+$phongboost ".4"
+$phongexponent 20
+$ambientocclusion 1
+}
+

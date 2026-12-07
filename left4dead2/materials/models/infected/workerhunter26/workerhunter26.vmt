@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/infected/workerhunter26/workerhunter26"
+	"$nocull" 1
+}

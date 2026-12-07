@@ -1,0 +1,21 @@
+VertexLitGeneric
+{
+$baseTexture "models\infected\610/boomer_color"
+$bumpmap "models\infected\boomer/boomer_normal"
+$allowdiffusemodulation 0
+$lightwarptexture "models\survivors\coach\coach_head_wrp"
+$halflambert 0
+$diffuseexp 1 $phong 1
+$phongfresnelranges "[.1 .5 1]"
+$phongtint "[1 1 1]"
+$phongboost 2
+$phongexponent 40
+$ambientocclusion 1
+
+$detail "models\infected\610\eye_detail"
+$detailblendfactor "0.8"
+$detailblendmode "5"
+$detailscale "1.0"
+$detailframe "0"
+
+}
